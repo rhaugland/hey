@@ -42,14 +42,17 @@
     }
 
     .hero-title {
-      font-family: 'Nunito', sans-serif;
-      font-size: clamp(5rem, 20vw, 14rem);
-      font-weight: 800;
-      line-height: 0.9;
-      color: var(--sun);
+      width: min(90vw, 820px);
       position: relative;
       z-index: 1;
-      margin-bottom: 0.4rem;
+      margin-bottom: -1rem;
+    }
+
+    .hero-title text {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      font-size: 108px;
+      fill: var(--sun);
     }
 
     .hero-sub {
@@ -348,7 +351,14 @@
 
   <!-- HERO -->
   <section class="hero">
-    <h1 class="hero-title">hey friend</h1>
+    <svg class="hero-title" viewBox="0 0 820 200" xmlns="http://www.w3.org/2000/svg" aria-label="hey friend">
+      <defs>
+        <path id="smile" d="M 30,170 Q 410,10 790,170"/>
+      </defs>
+      <text>
+        <textPath href="#smile" startOffset="50%" text-anchor="middle">hey friend</textPath>
+      </text>
+    </svg>
     <p class="hero-sub">glad you're here.</p>
     <p class="hero-really">really.</p>
     <p class="hero-tagline">because someone out there needs to hear it.</p>
