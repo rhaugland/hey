@@ -17,14 +17,14 @@
       align-items: center;
       justify-content: center;
       min-height: 100vh;
-      gap: 2rem;
+      gap: 1.5rem;
       padding: 2rem;
       font-family: 'Fredoka', sans-serif;
     }
 
     .label {
-      color: rgba(255,255,255,0.3);
-      font-size: 0.75rem;
+      color: rgba(255,255,255,0.25);
+      font-size: 0.72rem;
       letter-spacing: 0.1em;
       text-transform: uppercase;
     }
@@ -37,105 +37,87 @@
       position: relative;
       overflow: hidden;
       flex-shrink: 0;
-
-      /* scale to fit viewport */
       transform-origin: top center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
     }
 
-    /* subtle radial glow behind hoodie */
-    .ad::before {
-      content: '';
+    /* ---- TOP: HEADLINE ---- */
+    .ad-top {
       position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 600px;
-      height: 600px;
-      background: radial-gradient(circle, rgba(255,209,102,0.07) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    /* ---- BRAND MARK ---- */
-    .ad-brand {
-      position: absolute;
-      top: 64px;
+      top: 88px;
       left: 0;
       right: 0;
       text-align: center;
-      font-family: 'Fredoka One', cursive;
-      font-size: 28px;
-      letter-spacing: 0.08em;
-      text-transform: lowercase;
-      color: rgba(255,209,102,0.5);
-    }
-
-    /* ---- HOODIE ---- */
-    .ad-hoodie {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -52%);
-    }
-
-    /* ---- HEADLINE ---- */
-    .ad-headline {
-      position: absolute;
-      bottom: 220px;
-      left: 0;
-      right: 0;
-      text-align: center;
-    }
-
-    .ad-headline .line1 {
-      font-family: 'Fredoka One', cursive;
-      font-size: 108px;
       line-height: 1;
+    }
+
+    .line1 {
+      font-family: 'Fredoka One', cursive;
+      font-size: 136px;
       color: #FFD166;
       -webkit-text-stroke: 3px #0D0A07;
       paint-order: stroke fill;
       display: block;
+      line-height: 0.95;
     }
 
-    .ad-headline .line2 {
+    .line2 {
       font-family: 'Fredoka One', cursive;
-      font-size: 76px;
-      line-height: 1.1;
+      font-size: 88px;
       color: #E05D3E;
       display: block;
+      margin-top: 10px;
     }
 
-    /* ---- TAGLINE ---- */
-    .ad-tagline {
+    /* ---- MIDDLE: HOODIE ---- */
+    .ad-hoodie {
       position: absolute;
-      bottom: 100px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -44%);
+    }
+
+    /* ---- BOTTOM: TAGLINE + BADGE ---- */
+    .ad-bottom {
+      position: absolute;
+      bottom: 0;
       left: 0;
       right: 0;
-      text-align: center;
-      font-family: 'Fredoka', sans-serif;
-      font-size: 28px;
-      font-weight: 400;
-      color: rgba(255,251,240,0.4);
-      letter-spacing: 0.03em;
+      padding: 0 100px 80px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
     }
 
-    /* ---- COMING SOON BADGE ---- */
+    .ad-tagline {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 32px;
+      font-weight: 400;
+      color: rgba(255,251,240,0.38);
+      line-height: 1.35;
+      max-width: 500px;
+      text-align: left;
+    }
+
+    .ad-tagline strong {
+      color: rgba(255,251,240,0.7);
+      font-weight: 500;
+    }
+
     .ad-badge {
-      position: absolute;
-      top: 64px;
-      right: 72px;
       background: #FFD166;
       color: #0D0A07;
       font-family: 'Fredoka One', cursive;
-      font-size: 22px;
-      padding: 10px 24px;
+      font-size: 24px;
+      padding: 12px 28px;
       border-radius: 100px;
-      box-shadow: 3px 3px 0 #E05D3E;
-      transform: rotate(3deg);
+      box-shadow: 4px 4px 0 #E05D3E;
+      transform: rotate(2deg);
+      white-space: nowrap;
+      flex-shrink: 0;
     }
-
-    /* ===================================
-       SCALE TO FIT — JS handles this
-    =================================== */
   </style>
 </head>
 <body>
@@ -144,48 +126,36 @@
 
   <div class="ad" id="ad">
 
-    <!-- brand -->
-    <div class="ad-brand">hey friend</div>
-
-    <!-- coming soon badge -->
-    <div class="ad-badge">coming soon</div>
-
-    <!-- hoodie illustration — large, centered -->
-    <div class="ad-hoodie">
-      <svg width="560" height="620" viewBox="0 0 280 310" xmlns="http://www.w3.org/2000/svg">
-        <!-- sleeve left -->
-        <path d="M95 60 L18 90 L32 148 L78 132 L78 280" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1.2" stroke-linejoin="round"/>
-        <!-- sleeve right -->
-        <path d="M185 60 L262 90 L248 148 L202 132 L202 280" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1.2" stroke-linejoin="round"/>
-        <!-- body -->
-        <path d="M78 132 L78 280 L202 280 L202 132 L185 60 C178 82 162 94 140 94 C118 94 102 82 95 60 Z" fill="#202020" stroke="#2a2a2a" stroke-width="1.2" stroke-linejoin="round"/>
-        <!-- hood -->
-        <path d="M95 60 C102 84 118 96 140 96 C162 96 178 84 185 60" fill="#181818" stroke="#2a2a2a" stroke-width="1.2"/>
-        <!-- pocket -->
-        <rect x="96" y="178" width="88" height="68" rx="10" fill="#181818" stroke="#2a2a2a" stroke-width="1"/>
-        <line x1="140" y1="178" x2="140" y2="246" stroke="#2a2a2a" stroke-width="0.8"/>
-        <!-- chest text -->
-        <text x="140" y="155" text-anchor="middle"
-          font-family="Georgia, serif"
-          font-size="13" fill="#FFD166" font-weight="700" letter-spacing="0.6">hey friend</text>
-      </svg>
-    </div>
-
-    <!-- headline -->
-    <div class="ad-headline">
+    <!-- TOP: words first -->
+    <div class="ad-top">
       <span class="line1">hey friend,</span>
       <span class="line2">glad you're here.</span>
     </div>
 
-    <!-- tagline -->
-    <p class="ad-tagline">a hoodie that brings people together.</p>
+    <!-- MIDDLE: hoodie -->
+    <div class="ad-hoodie">
+      <svg width="520" height="580" viewBox="0 0 280 310" xmlns="http://www.w3.org/2000/svg">
+        <path d="M95 60 L18 90 L32 148 L78 132 L78 280" fill="#1a1a1a" stroke="#282828" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M185 60 L262 90 L248 148 L202 132 L202 280" fill="#1a1a1a" stroke="#282828" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M78 132 L78 280 L202 280 L202 132 L185 60 C178 82 162 94 140 94 C118 94 102 82 95 60 Z" fill="#1e1e1e" stroke="#282828" stroke-width="1.2" stroke-linejoin="round"/>
+        <path d="M95 60 C102 84 118 96 140 96 C162 96 178 84 185 60" fill="#181818" stroke="#282828" stroke-width="1.2"/>
+        <rect x="96" y="178" width="88" height="68" rx="10" fill="#181818" stroke="#282828" stroke-width="1"/>
+        <line x1="140" y1="178" x2="140" y2="246" stroke="#282828" stroke-width="0.8"/>
+        <text x="140" y="155" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#FFD166" font-weight="700" letter-spacing="0.6">hey friend</text>
+      </svg>
+    </div>
+
+    <!-- BOTTOM: tagline + badge -->
+    <div class="ad-bottom">
+      <p class="ad-tagline">say it without<br><strong>saying a word.</strong></p>
+      <div class="ad-badge">coming soon</div>
+    </div>
 
   </div>
 
   <p class="label">open in browser &rarr; screenshot &rarr; done</p>
 
   <script>
-    // Scale ad to fit viewport
     function scaleAd() {
       const ad = document.getElementById('ad');
       const vw = window.innerWidth - 64;
