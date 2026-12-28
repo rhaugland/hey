@@ -44,13 +44,6 @@
     }
 
     /* ---- TOP: HEADLINE ---- */
-    .ad-top {
-      position: absolute;
-      top: 40px;
-      left: 0;
-      right: 0;
-      text-align: center;
-    }
 
     .smile-svg {
       width: 920px;
@@ -77,9 +70,19 @@
     /* ---- MIDDLE: HOODIE ---- */
     .ad-hoodie {
       position: absolute;
-      top: 50%;
+      top: 36%;
       left: 50%;
-      transform: translate(-50%, -44%);
+      transform: translate(-50%, 0);
+      z-index: 10;
+    }
+
+    .ad-top {
+      position: absolute;
+      top: 40px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      z-index: 1;
     }
 
     /* ---- BOTTOM ---- */
@@ -136,7 +139,7 @@
           <path id="smile-ad" d="M 60,80 A 520,520 0 0 0 840,80"/>
         </defs>
         <text font-family="Nunito, sans-serif" font-weight="800" font-size="105" fill="#FFD166">
-          <textPath href="#smile-ad" startOffset="50%" text-anchor="middle">hey friend,</textPath>
+          <textPath href="#smile-ad" startOffset="50%" text-anchor="middle">hey friend</textPath>
         </text>
       </svg>
       <span class="line2">glad you're here.</span>
