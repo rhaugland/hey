@@ -79,44 +79,44 @@
       transform: translate(-50%, -44%);
     }
 
-    /* ---- BOTTOM: TAGLINE + BADGE ---- */
+    /* ---- BOTTOM ---- */
     .ad-bottom {
       position: absolute;
       bottom: 0;
       left: 0;
       right: 0;
-      padding: 0 100px 80px;
+      padding: 0 100px 72px;
       display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      text-align: center;
     }
 
     .ad-tagline {
       font-family: 'Nunito', sans-serif;
-      font-size: 32px;
-      font-weight: 700;
-      color: rgba(255,251,240,0.38);
-      line-height: 1.35;
-      max-width: 500px;
-      text-align: left;
+      font-size: 54px;
+      font-weight: 800;
+      color: #FFFBF0;
+      line-height: 1.1;
     }
 
-    .ad-tagline strong {
-      color: rgba(255,251,240,0.7);
-      font-weight: 700;
+    .ad-tagline em {
+      font-style: normal;
+      color: #FFD166;
     }
 
-    .ad-badge {
-      background: #FFD166;
-      color: #0D0A07;
+    .ad-offer {
       font-family: 'Nunito', sans-serif;
-      font-size: 24px;
-      padding: 12px 28px;
-      border-radius: 100px;
-      box-shadow: 4px 4px 0 #E05D3E;
-      transform: rotate(2deg);
-      white-space: nowrap;
-      flex-shrink: 0;
+      font-size: 28px;
+      font-weight: 700;
+      color: rgba(255,251,240,0.45);
+      letter-spacing: 0.01em;
+    }
+
+    .ad-offer strong {
+      color: #E05D3E;
+      font-weight: 800;
     }
   </style>
 </head>
@@ -145,10 +145,10 @@
       </svg>
     </div>
 
-    <!-- BOTTOM: tagline + badge -->
+    <!-- BOTTOM -->
     <div class="ad-bottom">
-      <p class="ad-tagline">just in case<br><strong>someone needs it.</strong></p>
-      <div class="ad-badge">coming soon</div>
+      <p class="ad-tagline">just in case <em>someone needs it.</em></p>
+      <p class="ad-offer">buy one for you. <strong>send one to a friend free.</strong></p>
     </div>
 
   </div>
