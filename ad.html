@@ -46,28 +46,32 @@
     /* ---- TOP: HEADLINE ---- */
     .ad-top {
       position: absolute;
-      top: 88px;
+      top: 40px;
       left: 0;
       right: 0;
       text-align: center;
-      line-height: 1;
     }
 
-    .line1 {
-      font-family: 'Nunito', sans-serif;
-      font-size: 136px;
-      font-weight: 800;
-      color: #FFD166;
+    .smile-svg {
+      width: 920px;
       display: block;
-      line-height: 0.95;
+      margin: 0 auto;
+    }
+
+    .smile-svg text {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 800;
+      font-size: 108px;
+      fill: #FFD166;
     }
 
     .line2 {
       font-family: 'Nunito', sans-serif;
       font-size: 88px;
+      font-weight: 700;
       color: #E05D3E;
       display: block;
-      margin-top: 10px;
+      margin-top: -30px;
     }
 
     /* ---- MIDDLE: HOODIE ---- */
@@ -127,7 +131,14 @@
 
     <!-- TOP: words first -->
     <div class="ad-top">
-      <span class="line1">hey friend,</span>
+      <svg class="smile-svg" viewBox="0 0 900 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <path id="smile-ad" d="M 50,270 Q 450,90 850,270"/>
+        </defs>
+        <text>
+          <textPath href="#smile-ad" startOffset="50%" text-anchor="middle">hey friend,</textPath>
+        </text>
+      </svg>
       <span class="line2">glad you're here.</span>
     </div>
 
