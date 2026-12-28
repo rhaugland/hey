@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hey friend, glad you're here.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black:  #0D0A07;
+      --black2: #161108;
+      --sun:    #FFD166;
+      --coral:  #E05D3E;
+      --cream:  #FFFBF0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Fredoka', sans-serif;
+      background: var(--black);
+      color: var(--cream);
+      overflow-x: hidden;
+    }
+
+    /* ===========================
+       HERO
+    =========================== */
+    .hero {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 1.5rem 7rem;
+      position: relative;
+    }
+
+    .hero-title {
+      font-family: 'Fredoka One', cursive;
+      font-size: clamp(5rem, 20vw, 14rem);
+      line-height: 0.9;
+      color: var(--sun);
+      -webkit-text-stroke: 4px var(--black);
+      paint-order: stroke fill;
+      position: relative;
+      z-index: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-sub {
+      font-family: 'Fredoka One', cursive;
+      font-size: clamp(2rem, 7vw, 5.5rem);
+      color: var(--coral);
+      line-height: 1.1;
+      position: relative;
+      z-index: 1;
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-really {
+      font-family: 'Fredoka One', cursive;
+      font-size: clamp(1.3rem, 3.5vw, 2.5rem);
+      color: rgba(255,251,240,0.3);
+      position: relative;
+      z-index: 1;
+      margin-bottom: 2rem;
+    }
+
+    .hero-tagline {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-weight: 500;
+      color: rgba(255,251,240,0.45);
+      position: relative;
+      z-index: 1;
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 2.2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Fredoka', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: rgba(255,251,240,0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      z-index: 1;
+    }
+
+    .scroll-hint::after {
+      content: '';
+      width: 2px;
+      height: 32px;
+      background: var(--sun);
+      opacity: 0.4;
+      border-radius: 2px;
+      animation: bounce 1.6s ease-in-out infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(6px); }
+    }
+
+    /* ===========================
+       WEAR IT EVERYWHERE
+    =========================== */
+    .section-wear {
+      background: var(--black2);
+      padding: 5rem 2rem 6rem;
+      text-align: center;
+    }
+
+    .section-wear h2 {
+      font-family: 'Fredoka One', cursive;
+      font-size: clamp(2.2rem, 6vw, 4.5rem);
+      color: var(--cream);
+      line-height: 1.2;
+      margin-bottom: 1.8rem;
+    }
+
+    .section-wear h2 em {
+      font-style: normal;
+      color: var(--sun);
+    }
+
+    .places {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.9rem;
+      max-width: 640px;
+      margin: 0 auto 2.4rem;
+    }
+
+    .place-tag {
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.05rem;
+      color: var(--black);
+      padding: 0.55rem 1.3rem;
+      border-radius: 6px;
+      display: inline-block;
+      box-shadow: 3px 3px 0 rgba(255,255,255,0.08);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .place-tag:hover {
+      transform: scale(1.08) rotate(0deg) !important;
+      box-shadow: 5px 5px 0 rgba(255,255,255,0.1);
+    }
+
+    .place-tag:nth-child(1) { background: var(--sun);   transform: rotate(-2deg); }
+    .place-tag:nth-child(2) { background: var(--coral); color: var(--cream); transform: rotate(1.5deg); }
+    .place-tag:nth-child(3) { background: var(--sun);   transform: rotate(-1deg); }
+    .place-tag:nth-child(4) { background: var(--coral); color: var(--cream); transform: rotate(2deg); }
+    .place-tag:nth-child(5) { background: var(--sun);   transform: rotate(-1.5deg); }
+    .place-tag:nth-child(6) { background: var(--coral); color: var(--cream); transform: rotate(1deg); }
+
+    .section-wear p {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      font-weight: 400;
+      color: rgba(255,251,240,0.5);
+      max-width: 440px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* ===========================
+       PRODUCT SECTION
+    =========================== */
+    .section-product {
+      background: var(--black);
+      padding: 6rem 2rem 7rem;
+    }
+
+    .product-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .product-visual {
+      display: flex;
+      justify-content: center;
+    }
+
+    .hoodie-sides {
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-end;
+    }
+
+    .hoodie-side {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hoodie-side svg {
+      width: 130px;
+      filter: drop-shadow(0 8px 24px rgba(255,209,102,0.15));
+    }
+
+    .side-label {
+      font-family: 'Fredoka One', cursive;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255,251,240,0.3);
+    }
+
+    .product-info { color: var(--cream); }
+
+    .product-eyebrow {
+      font-family: 'Fredoka One', cursive;
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--sun);
+      margin-bottom: 0.8rem;
+    }
+
+    .product-name {
+      font-family: 'Fredoka One', cursive;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      color: var(--cream);
+      line-height: 1.1;
+      margin-bottom: 1.2rem;
+    }
+
+    .product-name span {
+      display: block;
+      color: var(--coral);
+    }
+
+    .product-quote {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1rem, 1.8vw, 1.15rem);
+      font-weight: 400;
+      color: rgba(255,251,240,0.5);
+      line-height: 1.75;
+      margin-bottom: 0.6rem;
+      font-style: italic;
+    }
+
+    .product-tagline {
+      font-family: 'Fredoka', sans-serif;
+      font-size: clamp(1rem, 1.8vw, 1.1rem);
+      font-weight: 500;
+      color: rgba(255,251,240,0.75);
+      margin-bottom: 2rem;
+    }
+
+    .product-details {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .product-details li {
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1rem;
+      font-weight: 400;
+      color: rgba(255,251,240,0.45);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .product-details li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--sun);
+      flex-shrink: 0;
+    }
+
+    .product-btn {
+      display: inline-block;
+      background: var(--sun);
+      color: var(--black);
+      font-family: 'Fredoka One', cursive;
+      font-size: 1.15rem;
+      padding: 0.9rem 2.2rem;
+      border-radius: 100px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 4px 4px 0 var(--coral);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .product-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--coral);
+    }
+
+    /* ===========================
+       FOOTER
+    =========================== */
+    footer {
+      background: var(--black);
+      text-align: center;
+      padding: 1.6rem 1rem;
+      font-size: 0.85rem;
+      font-weight: 400;
+      color: rgba(255,251,240,0.2);
+      border-top: 1px solid rgba(255,255,255,0.05);
+    }
+
+    footer strong { color: var(--sun); font-weight: 500; }
+
+    /* ===========================
+       RESPONSIVE
+    =========================== */
+    @media (max-width: 680px) {
+      .product-inner {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        text-align: center;
+      }
+      .product-details li { justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1 class="hero-title">hey friend</h1>
+    <p class="hero-sub">glad you're here.</p>
+    <p class="hero-really">really.</p>
+    <p class="hero-tagline">because someone out there needs to hear it.</p>
+    <div class="scroll-hint">keep going</div>
+  </section>
+
+  <!-- WEAR IT EVERYWHERE -->
+  <section class="section-wear">
+    <h2>wear it <em>everywhere.</em></h2>
+    <div class="places">
+      <span class="place-tag">the coffee shop</span>
+      <span class="place-tag">the airport</span>
+      <span class="place-tag">the grocery store</span>
+      <span class="place-tag">the dog park</span>
+      <span class="place-tag">the waiting room</span>
+      <span class="place-tag">the first day of anything</span>
+    </div>
+    <p>you never know who's going to look up, read it, and smile for the first time all day.</p>
+  </section>
+
+  <!-- PRODUCT -->
+  <section class="section-product">
+    <div class="product-inner">
+
+      <div class="product-visual">
+        <div class="hoodie-sides">
+
+          <!-- FRONT -->
+          <div class="hoodie-side">
+            <svg viewBox="0 0 220 260" xmlns="http://www.w3.org/2000/svg">
+              <path d="M74 50 L14 74 L26 122 L62 108 L62 232" fill="#1c1c1c" stroke="#2e2e2e" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M146 50 L206 74 L194 122 L158 108 L158 232" fill="#1c1c1c" stroke="#2e2e2e" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M62 108 L62 232 L158 232 L158 108 L146 50 C140 68 128 78 110 78 C92 78 80 68 74 50 Z" fill="#222222" stroke="#2e2e2e" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M74 50 C80 70 92 80 110 80 C128 80 140 70 146 50" fill="#1a1a1a" stroke="#2e2e2e" stroke-width="1.5"/>
+              <rect x="76" y="150" width="68" height="52" rx="8" fill="#1a1a1a" stroke="#2e2e2e" stroke-width="1"/>
+              <line x1="110" y1="150" x2="110" y2="202" stroke="#2e2e2e" stroke-width="0.8"/>
+              <text x="110" y="132" text-anchor="middle" font-family="Georgia, serif" font-size="11" fill="#FFD166" font-weight="700" letter-spacing="0.4">hey friend</text>
+            </svg>
+            <span class="side-label">front</span>
+          </div>
+
+          <!-- BACK -->
+          <div class="hoodie-side">
+            <svg viewBox="0 0 220 260" xmlns="http://www.w3.org/2000/svg">
+              <path d="M74 50 L14 74 L26 122 L62 108 L62 232" fill="#1c1c1c" stroke="#2e2e2e" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M146 50 L206 74 L194 122 L158 108 L158 232" fill="#1c1c1c" stroke="#2e2e2e" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M62 108 L62 232 L158 232 L158 108 L146 50 C140 68 128 78 110 78 C92 78 80 68 74 50 Z" fill="#222222" stroke="#2e2e2e" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M74 50 C80 70 92 80 110 80 C128 80 140 70 146 50" fill="#1a1a1a" stroke="#2e2e2e" stroke-width="1.5"/>
+              <text x="110" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#E05D3E" font-weight="700" letter-spacing="0.3">glad you're here.</text>
+            </svg>
+            <span class="side-label">back</span>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="product-info">
+        <p class="product-eyebrow">the hoodie</p>
+        <h2 class="product-name">
+          hey friend,
+          <span>glad you're here.</span>
+        </h2>
+        <p class="product-quote">"it's just a hoodie. except when it changes someone's whole day."</p>
+        <p class="product-tagline">four words. one hoodie. a little bit of magic.</p>
+        <ul class="product-details">
+          <li>soft midweight fleece</li>
+          <li>unisex sizing, runs relaxed</li>
+          <li>black with yellow + coral lettering</li>
+          <li>made to be worn everywhere</li>
+        </ul>
+        <a href="#" class="product-btn">get notified when it drops</a>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    made with warmth by <strong>hey friend</strong> &mdash; &copy; 2026
+  </footer>
+
+</body>
+</html>
