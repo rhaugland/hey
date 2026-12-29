@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>font samples 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Quicksand:wght@400;600;700&family=Poppins:wght@400;700&family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Jost:wght@400;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #0D0A07;
+      padding: 3rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .page-label {
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255,251,240,0.25);
+      margin-bottom: 0.5rem;
+    }
+
+    .sample {
+      width: 100%;
+      max-width: 740px;
+      background: #161108;
+      border-radius: 12px;
+      padding: 2.2rem 2.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .font-name {
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FFD166;
+      opacity: 0.55;
+    }
+
+    .headline {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #FFD166;
+      line-height: 1;
+    }
+
+    .headline span { color: #E05D3E; }
+
+    .tagline {
+      font-size: 1.25rem;
+      font-weight: 400;
+      color: rgba(255,251,240,0.75);
+      line-height: 1.4;
+      padding-top: 0.3rem;
+    }
+
+    .sub {
+      font-size: 0.8rem;
+      color: rgba(255,251,240,0.25);
+      font-family: 'Nunito', sans-serif;
+      padding-top: 0.2rem;
+    }
+
+    /* reference — caveat */
+    .f-caveat    { font-family: 'Caveat', cursive; }
+
+    /* contenders */
+    .f-nunito    { font-family: 'Nunito', sans-serif; }
+    .f-quicksand { font-family: 'Quicksand', sans-serif; }
+    .f-poppins   { font-family: 'Poppins', sans-serif; font-size: 1.1rem; }
+    .f-dm        { font-family: 'DM Sans', sans-serif; }
+    .f-jost      { font-family: 'Jost', sans-serif; }
+
+    .divider {
+      width: 100%;
+      max-width: 740px;
+      height: 1px;
+      background: rgba(255,255,255,0.04);
+      margin: 0.4rem 0;
+    }
+
+    .section-label {
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,251,240,0.15);
+      width: 100%;
+      max-width: 740px;
+      padding-left: 4px;
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <p class="page-label">font samples — the sweet spot</p>
+
+  <p class="section-label">reference</p>
+
+  <!-- Caveat (current) -->
+  <div class="sample">
+    <span class="font-name">Caveat — current</span>
+    <div class="headline f-caveat">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-caveat">just in case someone needs it.</div>
+    <span class="sub">too scribbly, feels off</span>
+  </div>
+
+  <div class="divider"></div>
+  <p class="section-label">contenders</p>
+
+  <!-- Nunito -->
+  <div class="sample">
+    <span class="font-name">Nunito</span>
+    <div class="headline f-nunito">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-nunito">just in case someone needs it.</div>
+    <span class="sub">rounded terminals, warm without trying, feels human</span>
+  </div>
+
+  <!-- Quicksand -->
+  <div class="sample">
+    <span class="font-name">Quicksand</span>
+    <div class="headline f-quicksand">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-quicksand">just in case someone needs it.</div>
+    <span class="sub">soft and geometric, sits right between handwriting and clean</span>
+  </div>
+
+  <!-- Poppins -->
+  <div class="sample">
+    <span class="font-name">Poppins</span>
+    <div class="headline f-poppins">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-poppins">just in case someone needs it.</div>
+    <span class="sub">modern and clean, more structured — leans slightly corporate</span>
+  </div>
+
+  <!-- DM Sans -->
+  <div class="sample">
+    <span class="font-name">DM Sans</span>
+    <div class="headline f-dm">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-dm">just in case someone needs it.</div>
+    <span class="sub">clean, confident, used by human-first brands</span>
+  </div>
+
+  <!-- Jost -->
+  <div class="sample">
+    <span class="font-name">Jost</span>
+    <div class="headline f-jost">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-jost">just in case someone needs it.</div>
+    <span class="sub">geometric but friendly, confident without being cold</span>
+  </div>
+
+</body>
+</html>

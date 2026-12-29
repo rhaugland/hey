@@ -49,13 +49,7 @@
       width: 920px;
       display: block;
       margin: 0 auto;
-    }
-
-    .smile-svg text {
-      font-family: 'Nunito', sans-serif;
-      font-weight: 800;
-      font-size: 108px;
-      fill: #FFD166;
+      overflow: visible;
     }
 
     .line2 {
@@ -63,22 +57,31 @@
       font-size: 88px;
       font-weight: 700;
       color: #E05D3E;
+      line-height: 1;
       display: block;
-      margin-top: -30px;
     }
 
     /* ---- MIDDLE: HOODIE ---- */
     .ad-hoodie {
       position: absolute;
-      top: 36%;
+      top: 38%;
       left: 50%;
       transform: translate(-50%, 0);
       z-index: 10;
     }
 
-    .ad-top {
+    .ad-arch {
       position: absolute;
-      top: 40px;
+      top: -25px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      z-index: 1;
+    }
+
+    .ad-glad {
+      position: absolute;
+      top: 310px;
       left: 0;
       right: 0;
       text-align: center;
@@ -101,7 +104,7 @@
 
     .ad-tagline {
       font-family: 'Nunito', sans-serif;
-      font-size: 54px;
+      font-size: 38px;
       font-weight: 800;
       color: #FFFBF0;
       line-height: 1.1;
@@ -132,16 +135,20 @@
 
   <div class="ad" id="ad">
 
-    <!-- TOP: words first -->
-    <div class="ad-top">
-      <svg class="smile-svg" viewBox="0 0 900 320" xmlns="http://www.w3.org/2000/svg">
+    <!-- TOP: hey friend arch -->
+    <div class="ad-arch">
+      <svg class="smile-svg" viewBox="0 -20 900 260" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <path id="smile-ad" d="M 60,80 A 520,520 0 0 0 840,80"/>
+          <path id="smile-ad" d="M 60,200 A 890,890 0 0 0 840,200"/>
         </defs>
         <text font-family="Nunito, sans-serif" font-weight="800" font-size="105" fill="#FFD166">
           <textPath href="#smile-ad" startOffset="50%" text-anchor="middle">hey friend</textPath>
         </text>
       </svg>
+    </div>
+
+    <!-- glad you're here — independent -->
+    <div class="ad-glad">
       <span class="line2">glad you're here.</span>
     </div>
 

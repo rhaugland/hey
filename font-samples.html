@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>font samples</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Kalam:wght@300;400;700&family=Patrick+Hand&family=Permanent+Marker&family=Covered+By+Your+Grace&family=Fredoka+One&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: #0D0A07;
+      padding: 3rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .page-label {
+      font-family: 'Fredoka One', cursive;
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(255,251,240,0.25);
+      margin-bottom: 1rem;
+    }
+
+    .sample {
+      width: 100%;
+      max-width: 740px;
+      background: #161108;
+      border-radius: 12px;
+      padding: 2.4rem 2.8rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      border: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .font-name {
+      font-family: 'Fredoka One', cursive;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #FFD166;
+      opacity: 0.6;
+    }
+
+    .headline {
+      font-family: 'Fredoka One', cursive;
+      font-size: 2rem;
+      color: #FFD166;
+      line-height: 1;
+    }
+
+    .headline span { color: #E05D3E; }
+
+    .tagline {
+      font-size: 1.5rem;
+      color: rgba(255,251,240,0.85);
+      line-height: 1.4;
+      padding-top: 0.4rem;
+    }
+
+    .sub {
+      font-size: 0.95rem;
+      color: rgba(255,251,240,0.3);
+      font-family: 'Fredoka One', cursive;
+      letter-spacing: 0.04em;
+    }
+
+    /* per-font */
+    .f-caveat       { font-family: 'Caveat', cursive; font-size: 1.7rem; }
+    .f-kalam        { font-family: 'Kalam', cursive; font-weight: 300; }
+    .f-patrick      { font-family: 'Patrick Hand', cursive; font-size: 1.3rem; }
+    .f-marker       { font-family: 'Permanent Marker', cursive; font-size: 1.3rem; }
+    .f-covered      { font-family: 'Covered By Your Grace', cursive; font-size: 1.6rem; }
+
+    .divider {
+      width: 100%;
+      max-width: 740px;
+      height: 1px;
+      background: rgba(255,255,255,0.05);
+      margin: 0.5rem 0;
+    }
+  </style>
+</head>
+<body>
+
+  <p class="page-label">font samples — tagline in context</p>
+
+  <!-- Caveat -->
+  <div class="sample">
+    <span class="font-name">Caveat</span>
+    <div class="headline">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-caveat">just in case someone needs it.</div>
+    <span class="sub">loose, genuine, like a real person wrote it</span>
+  </div>
+
+  <!-- Kalam -->
+  <div class="sample">
+    <span class="font-name">Kalam</span>
+    <div class="headline">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-kalam">just in case someone needs it.</div>
+    <span class="sub">warm and clean, more intentional feel</span>
+  </div>
+
+  <!-- Patrick Hand -->
+  <div class="sample">
+    <span class="font-name">Patrick Hand</span>
+    <div class="headline">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-patrick">just in case someone needs it.</div>
+    <span class="sub">tidy handwriting, like a designer's notebook</span>
+  </div>
+
+  <!-- Permanent Marker -->
+  <div class="sample">
+    <span class="font-name">Permanent Marker</span>
+    <div class="headline">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-marker">just in case someone needs it.</div>
+    <span class="sub">bold, confident, Sharpie energy</span>
+  </div>
+
+  <!-- Covered By Your Grace -->
+  <div class="sample">
+    <span class="font-name">Covered By Your Grace</span>
+    <div class="headline">hey friend, <span>glad you're here.</span></div>
+    <div class="tagline f-covered">just in case someone needs it.</div>
+    <span class="sub">casual and clean, very approachable</span>
+  </div>
+
+</body>
+</html>
